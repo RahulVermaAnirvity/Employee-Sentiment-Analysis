@@ -1,0 +1,50 @@
+======================================================================
+EMPLOYEE SENTIMENT ANALYSIS - COMPREHENSIVE SUMMARY
+======================================================================
+
+1. DATASET OVERVIEW:
+   - Total messages: 2191
+   - Unique employees: 10
+   - Date range: 2010-01-01 to 2011-12-31
+
+2. SENTIMENT DISTRIBUTION:
+   - Neutral: 1056 messages (48.2%)
+   - Positive: 971 messages (44.3%)
+   - Negative: 164 messages (7.5%)
+
+3. KEY FINDINGS:
+   - Monthly score range: -1.0 to 13.0
+   - Most active employee: lydia.delgado@enron.com
+   - Messages from top employee: 284
+   - Flight risk cases: 2
+
+4. PREDICTIVE MODEL PERFORMANCE:
+   - R-squared: 0.9031
+   - Most influential feature: avg_messages_per_month
+
+5. EMPLOYEE ENGAGEMENT INSIGHTS:
+   - Positive to Negative ratio: 5.9:1
+   - Overall positivity rate: 44.3%
+   - Neutral communication rate: 48.2%
+   - Top performer: lydia.delgado@enron.com (avg score: 4.4)
+   - Needs attention: rhonda.denton@enron.com (avg score: 2.2)
+   - Overall engagement level: Medium
+
+6. TEMPORAL TRENDS:
+   - Peak activity month: 2010-04 (92 messages)
+
+7. RECOMMENDATIONS:
+   🟢 STRENGTHS:
+      - High positive sentiment (44.3%)
+      - Excellent predictive model (R² = 0.903)
+      - Low negative sentiment (7.5%)
+   🟡 OPPORTUNITIES:
+      - Reduce neutral communications
+      - Distribute communication load
+   🔮 NEXT STEPS:
+      - Implement continuous monitoring
+      - Use model for early intervention
+
+======================================================================
+END OF REPORT
+======================================================================
